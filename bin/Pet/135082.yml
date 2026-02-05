@@ -1,0 +1,26 @@
+#1 落后补偿 
+#2 碰撞保护 / 10
+#4 引擎宝宝 / 10
+#6 燃料宝宝 / 10
+#7 点火宝宝 / 10 
+#8 进气宝宝 / 10
+name:  御龙少女
+Level: 30 #等级
+TopStatus: 3 #最高几级形态，最大为4
+StrengLevel: 10 #最大强化等级
+Skills: #基础属性
+  - SkillID: 1
+    Value: 100
+  - SkillID: 2
+    Value: 1000
+  - SkillID: 7
+    Value: 100
+TopLevel: #强化属性
+  - SkillID: 6
+    Value: 100
+  - SkillID: 8
+    Value: 100
+  - SkillID: 2
+    Value: 50
+  - SkillID: 7
+    Value: 100

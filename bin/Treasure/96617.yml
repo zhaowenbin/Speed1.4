@@ -1,0 +1,98 @@
+- Seed: 10 #宝珠
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 21988 # 这个是衣服ID  物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0  #-1显示永久
+    - ItemId: 21982  #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22018  #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22042 #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22048 #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22054 #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22060 #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22072 #物品ID 物品ID
+      ItemNum: 17 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久 #0显示数量-1显示永久
+- Seed: 2000 
+  ItemType: 2 #这个是第二页  可以吧容易出的放这个下面
+  Items:
+    - ItemId: 22017 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 21987 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 21981 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 21993 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 21999 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22005 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22011 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22023 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22029 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22035 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22041 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22047 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22053 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22059 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久
+    - ItemId: 22065 #物品ID 物品ID
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: 0 # -1显示永久

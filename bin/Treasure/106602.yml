@@ -1,0 +1,232 @@
+- Seed: 1 ##概率种子(1-100)
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 25155 #亚洲总决赛冠军套装
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 81118 #谁是车王选手头盔
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 96668 #SSC季度冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 81112 #谁是车王选手头盔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124782 #SSC22秋冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124647 #全国公开赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123188 #车王S13冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120395 #SSC22春冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118881 #公开赛S6冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 114335 #车王S12冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 114334 #SSC个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 114333 #公开赛S5冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 112754 #谁是车王S11冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 111288 #SSC个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 111287 #公开赛S4冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1   
+    - ItemId: 108374 #车王S10冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 107094 #公开赛S3冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 107074 #SSC个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104537 #车王S9冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 103230 #SSC20春季冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 96700 #谁是车王S7冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 96669 #谁是车王S7冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 95403 #谁是车王S6冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 90548 #SSC季度冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 90547 #SSC季度冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 87878 #SSC分站冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 87877 #SSC分站冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 85564 #SSC秋季赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+
+
+- Seed: 95 ##概率种子
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 85563 #SSC秋季赛冠军皇冠
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: 0 #0显示数量-1显示永久
+    - ItemId: 82113 #谁是车王个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 79406 #SSC春季赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78813 #SSC分站赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78812 #SSC分站赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74745 #谁是车王冠军皇冠
+      ItemNum: 1
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 73513 #全民争霸冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 69105 #中越对抗赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 68121 #个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 67307 #SSC季赛个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 34820 #SSC季赛个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 34817 #谁是车王冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 32466 #SSC2013个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 32465 #SSC2013个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27747 #WCG世界赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1    
+    - ItemId: 27436 #SSC2012个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27433 #SSC2012个人冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 26882 #WCG中国区冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 26879 #WCG中国区冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 25372 #亚洲总决赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 22796 #ssc冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 20364 #WCG2010-冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 20361 #WCG2010-冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 19350 #超级联赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 19347 #超级联赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 14708 #挑战赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 14330 #挑战赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      

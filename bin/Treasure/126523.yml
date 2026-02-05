@@ -1,0 +1,868 @@
+- Seed: 50 ##概率种子(1-100)
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 126429 #艾丽莎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 118970 #雪凝公主
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 108456 #神笔牛牛
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102197 #子鼠灵韵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 104739 #小吕布
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108458 #小貂蝉
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 127758 #冰凤
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116911 #小赵云
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 127763 #贺春双子兔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 127762 #画中仙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 127761 #齐天小圣
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 20664 #白金神兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+
+- Seed: 200 ##概率种子
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 127760 #源极之星X
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 127759 #提灯小蓝兔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126434 #帝皇驹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126433 #小幽灵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126432 #蔷薇公主
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126430 #冬之神玄冥
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126431 #天鹅幻羽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126431 #天鹅幻羽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126428 #仙兽-麒麟
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126427 #炎龙侠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124851 #加鲁鲁兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124850 #河神
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124849 #迪路兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124708 #暴龙兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123402 #苍穹仙灵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123401 #星辉龙王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123400 #金乌
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123399 #昙花仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123398 #魔王天狮
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123397 #秋之神蓐收
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123396 #人参果仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 122195 #奇趣喵星
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 122194 #避水金睛兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 122193 #夏之神祝融
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 122192 #宇航员-吉兔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 120641 #春之神句芒
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 120640 #赤炎干将
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 120639 #电玩小子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 120280 #菜狗
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 119078 #闹春小虎队
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 119077 #SPD女团
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118969 #小黄忠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118968 #小马超
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118864 #雪宝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118740 #浪味仙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118739 #旺旺
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118402 #缤纷独角兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116912 #小张飞
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116910 #牛魔王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116909 #申公豹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116908 #哮天犬
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116907 #活力阿狸
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116906 #侦探少女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116904 #浮梦飞马
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 115751 #汪汪激斗犬
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 115750 #笔墨丹青
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 115749 #笔墨扶摇
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113910 #小关羽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113909 #苗族阿妹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113908 #毛球小花仙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113907 #花木兰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113906 #仙兽-白虎
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112896 #白泽仙兽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112895 #赏金猎人
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112894 #Hollokitty猫
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112695 #未来之光
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112109 #傲世青龙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112108 #雪山鹿灵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 112107 #锦鲤仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109557 #小白龙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109556 #哪吒三太子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109555 #月蛾仙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109554 #幻魅双生子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 71553 #纪念版飞虎王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78274 #浴血火凤
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 92810 #时光爱丽丝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109553 #暗影主宰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109419 #青瓷牛牛
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108459 #幽山雪豹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108457 #正义兔女侠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108455 #北极兔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108454 #双生幽狼
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 107363 #天堂之音-里拉
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 107362 #旋风少女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106563 #辛巴狮王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123401 #星辉龙王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106562 #恶魔小侦探
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106561 #妖狐武士
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106560 #沙滩小分队
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106559 #芙蓉仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106558 #游鸿蓝鲸
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 104740 #沁灵雪女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 104738 #炽焰机甲龙
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 103027 #电音悠比
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102937 #地狱龙王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102202 #神龟阿忍
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102201 #武士犬奇奇
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126431 #天鹅幻羽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102200 #机械鼠小弟
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102199 #浪漫花童
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102198 #乐享舞狮队
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102197 #子鼠灵韵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102195 #圣光大天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100855 #花嫁丽娜
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100037 #海豹嘟嘟
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100853 #极星公主米娜
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100036 #幽冥玄武
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 98792 #草莓小妹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 98791 #白翎雀王
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 98790 #天蓬元帅
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 98341 #水手鸽小妹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1   
+      #20230914
+    - ItemId: 20125 #光天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 23647 #霹雳天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 26111 #美人鱼
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 26613 #胜利天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30459 #帅气小正太
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30460 #萌动小萝莉
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30458 #小橘子天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30838 #海的女儿
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 31906 #蝴蝶仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 32268 #纪念版胜利天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 32269 #纪念版霹雳天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 32422 #情侣贵族专属宠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 33740 #粉恋小天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 34300 #萌态小子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 34834 #莲爱天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 34835 #紫蝶仙灵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 60425 #白羊萝莉
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 60426 #南瓜宝宝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62747 #海神奈伊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62748 #白勇太
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62750 #乔治王子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62751 #米娅公主
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 63391 #水灵天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 63691 #蓝钻布鲁王子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 65098 #美国队长
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 65099 #通灵忍者
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 65849 #初音天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 66588 #金狮燎原
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 67488 #萌音天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 67489 #小公举
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 67491 #缘梦天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68114 #双星宝贝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68124 #仙灵处女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68716 #铠甲天秤
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68717 #浴火天蝎
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 69195 #绯樱萝莉
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 69196 #小王子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 69197 #狂热射手
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 70020 #亦幻水瓶
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 70021 #雷炎摩羯
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 71550 #齐天大圣
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 71552 #纪念版光天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 71556 #涵情双鱼
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72266 #樱本幻魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72267 #傲血白羊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72719 #雪豹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72720 #冥想双子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72721 #战将金牛
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 72722 #小红帽
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 73674 #至善巨蟹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74153 #美人鱼至尊纪念版
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74349 #草帽路飞
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74350 #魔法紫灵
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74960 #蓝冥武士
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74961 #绿冥仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 74965 #熊本熊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 75772 #万能叮当猫
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 75773 #救世超人
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 76964 #蓝瘦香菇
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 77193 #萌兔绅士
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78275 #凝语依依
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78277 #热恋宝贝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78279 #萌兔公主
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78280 #小橘子纪念版
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78281 #白勇太纪念版
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 78283 #疯狂可达鸭
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80148 #白雪公主
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80149 #小狐女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80371 #星光小橘子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80502 #甜心护士小爱
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80503 #马戏皇后小圆
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 82211 #懵懂喵星人
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 82238 #小鹿GG
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 82239 #小爱MM
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 83028 #月宫小仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 84785 #卡布比
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 85923 #蒲公英仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 86703 #掌飞白勇太
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 86987 #花仙子露娜
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 86988 #花精灵安迪
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88072 #樱花仙子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88943 #玉女潇潇
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88944 #蒙面小魔女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 89923 #西瓜王子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 89925 #7号球员白勇太
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 90932 #华裳玉鬟
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 90933 #纨绔小正太
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 91945 #赏金猫女郎
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 91946 #排球狐宝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 92809 #艾萌兔兔酱
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 93549 #凝露精灵珞丽丝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 93550 #圣鸢天使艾思睿
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 93555 #梅灵婉香
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 94811 #电玩少女哆咪酱
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 94827 #部落射手小分队
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 94912 #俏皮小曲童
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 95671 #午后茶会爱丽丝
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 96447 #学院小橘子
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 96771 #猫女小护士
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100035 #迷幻海妖
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 104740 #沁灵雪女
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1

@@ -1,0 +1,224 @@
+##魔法阵兑换商店 最多只能设置20个 多了会导致崩溃
+EAIT_CAR:
+ - ItemId: 144521 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 144524 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 144523 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 119059 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 127441 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 127438 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 8000
+ - ItemId: 68642 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 17354 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 18767 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 75807 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 24146 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 24924 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 22097 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 71454 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 28110 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 30808 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 21319 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 23378 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 24410 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+ - ItemId: 26144 #道具id
+   ItemNum: 1 #数量
+   AvailPeriod: -1 #0显示数量 -1显示永久
+   ItemType: 2 #稀有属性
+   ComsumeItemNum: 800
+EAIT_PET:
+  - ItemId: 118970
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 134942
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 135081
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 135082
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 135083
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 135084
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000  
+  - ItemId: 136609
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000 
+  - ItemId: 136606
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000 
+  - ItemId: 138313
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 15000 
+EAIT_SEAT:
+  - ItemId: 135078
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 138312
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 138311
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 136603
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 136602
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 136601
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 135078
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 133621
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 133620
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 132177
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 132176
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 130637
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 130636
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 129299
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000
+  - ItemId: 127757
+    ItemNum: 1
+    AvailPeriod: -1
+    ItemType: 2
+    ComsumeItemNum: 5000

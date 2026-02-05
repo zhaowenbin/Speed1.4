@@ -1,0 +1,64 @@
+-  Experience: 0 #奖励经验 #第一天
+   SuperMoney: 108888 #奖励点券
+   Items:
+     - ItemId: 21982 #道具id
+       ItemNum: 8888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0
+-  Experience: 0 #奖励经验 #第二天
+   SuperMoney: 158888 #奖励点券
+   Items:
+     - ItemId: 21988 #道具id
+       ItemNum: 8888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0
+-  Experience: 0 #奖励经验 #第三天
+   SuperMoney: 258888 #奖励点券
+   Items: 
+-  Experience: 0 #奖励经验 #第四天
+   SuperMoney: 88888 #奖励点券
+   Items:
+     - ItemId: 127748 #道具id
+       ItemNum: 8888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0
+-  Experience: 0 #奖励经验 #第五天
+   SuperMoney: 88888 #奖励点券
+   Items:
+     - ItemId: 127748 #道具id
+       ItemNum: 88888888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 20
+-  Experience: 0 #奖励经验 #第六天
+   SuperMoney: 88888 #奖励点券
+   Items:
+     - ItemId: 127748 #道具id
+       ItemNum: 8888888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0
+-  Experience: 0 #奖励经验 #第七天
+   SuperMoney: 88888 #奖励点券
+   Items:
+     - ItemId: 127748 #道具id
+       ItemNum: 88888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0  
+-  Experience: 588888 #奖励经验 #签到3周领取终极奖励
+   SuperMoney: 8888888 #奖励点券
+   Items: 
+     - ItemId: 127748 #道具id
+       ItemNum: 1388888888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 0
+     - ItemId: 21988 #道具id
+       ItemNum: 10 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 2
+     - ItemId: 127748 #道具id
+       ItemNum: 108888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 2
+     - ItemId: 127748 #道具id
+       ItemNum: 168888 #数量
+       AvailPeriod: 0 #0显示数量 -1显示永久
+       ItemType: 2

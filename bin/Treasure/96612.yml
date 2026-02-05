@@ -1,0 +1,2818 @@
+- Seed: 1 ##概率种子(1-100)  全S车
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 10024
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 10071
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11147
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11352
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11371
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12258
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12259
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12264
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+- Seed: 10000 ##概率种子(1-100)  全S车
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 10024
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 10071
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11147
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11352
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 11371
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12258
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12259
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12264
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12462
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12720
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12823
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12824
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 12946
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13178
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13307
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13308
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13310
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13314
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13532
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13702
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 13802
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14101
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14302
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14487
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14488
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14952
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 14959
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 15985
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 15990
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 16567
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 16568
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 16569
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17105
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17106
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17110
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17661
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17662
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 17672
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18172
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18177
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18759
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18761
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18765
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 18768
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19295
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19297
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19299
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19301
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19615
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19619
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19620
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19621
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19952
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19964
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 19965
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20237
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20239
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20357
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20453
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20762
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20763
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20764
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20776
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 20777
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21079
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21080
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21081
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21087
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21263
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21264
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21265
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21266
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21576
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21577
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21578
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21579
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21900
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21901
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21902
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21903
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21916
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21917
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21918
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21919
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21920
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21921
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21922
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21923
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21924
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21925
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21926
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21927
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21928
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21929
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 21930
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22099
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22100
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22101
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22538
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22633
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22634
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22635
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22636
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 22637
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23007
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23008
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23009
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23010
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23056
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23057
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23058
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23060
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23233
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23371
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23372
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23373
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23347
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23455
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23456
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23457
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23666
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23671
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23672
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23673
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23674
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23982
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23983
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23984
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23985
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 23986
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24206
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24207
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24208
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24209
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24402
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24403
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24404
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24405
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24601
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24602
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24603
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24626
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24859
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24829
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24925
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24926
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24927
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24928
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 24929
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25393
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25394
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25395
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25396
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25617
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25618
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25619
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25868
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25869
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25870
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25881
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25882
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 25883
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26145
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26146
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26147
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26148
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26149
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26576
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26577
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26578
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26579
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26634
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26661
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26662
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26663
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26929
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26930
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26951
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26952
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 26953
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27232
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27233
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27234
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27235
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27236
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27470
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27593
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27594
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27595
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27596
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 27597
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28101
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28102
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28103
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28104
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28105
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28106
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28107
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28108
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28109
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28656
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28657
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28658
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28659
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28660
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28661
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28780
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28781
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28782
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 28783
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 29364
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 29365
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 29366
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 29369
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 29440
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30109
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30110
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30111
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30112
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30113
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30809
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30810
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30811
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30812
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30813
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30814
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30815
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30891
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30892
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30893
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30894
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30895
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 30896
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31571
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31572
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31573
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31574
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31913
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31914
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31915
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31916
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31917
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31918
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31919
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31920
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 31921
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32409
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32410
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32411
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32412
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32413
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32414
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32415
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32416
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32417
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32820
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32821
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32822
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32823
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32824
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 32826
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33259
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33260
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33261
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33262
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33263
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33268
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33269
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33790
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33791
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33792
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 33793
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34393
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34394
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34395
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34396
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34852
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34853
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34858
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34859
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34863
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 34865
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 60031
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 60032
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 60435
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 60436
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62773
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62774
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62775
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62776
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62777
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 62862
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63432
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63433
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63434
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63435
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63436
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63437
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63501
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63509
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63703
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63704
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63706
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63707
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63708
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 63709
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 64296
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 64880
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 64881
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 64882
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65110
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65686
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65865
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65866
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65867
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 65868
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 66601
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 66602
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 66603
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 66604
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67305
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67341
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67405
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67406
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67407
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67408
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 67409
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68096
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68097
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68098
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68099
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68100
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68644
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68645
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68646
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68647
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 68727
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 69208
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 69209
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 69210
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 69211
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 70048
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 70049
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 70051
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 70715
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71456
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71457
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71458
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71459
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71460
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71461
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71462
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 71463
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 72278
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 72279
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 72742
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73220
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73221
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73485
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73517
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73698
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73699
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 73700
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74249
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74251
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74253
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74257
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74364
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74894
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 74895
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 75585
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 75809
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 75810
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 75811
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 75812
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 76200
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 76300
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 76478
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 76479
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 77237
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 77238
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78297
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78298
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78299
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78300
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78301
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78302
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78303
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78765
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78912
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 78913
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80162
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80163
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80168
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80169
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80170
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80171
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80543
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80544
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80545
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 80546
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 81107
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 81127
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 81294
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 81298
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 81887
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82109
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82250
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82251
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82252
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82253
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 82254
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 83040
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 83041
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 83718
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 83987
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 83988
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 84544
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 84664
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 84870
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 84871
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 85950
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 85951
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 86999
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87725
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87726
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87727
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87963
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87964
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 87965
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 88090
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 88685
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 88686
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 88866
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 88867
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89750
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89787
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89937
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89938
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89939
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89940
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 89943
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 90946
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 90947
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91068
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91069
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91070
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91720
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91960
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 91961
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92842
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92843
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92847
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92848
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92849
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 92852
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93347
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93348
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93349
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93574
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93575
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 93576
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94371
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94396
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94425
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94845
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94846
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 94849
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95660
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95683
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95684
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95685
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95688
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 95751
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96480
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96600
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96601
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96602
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96610
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96679
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96786
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96787
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 96788
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 97535
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98264
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98265
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98266
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98267
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98268
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98637
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98831
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98832
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98833
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98834
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98837
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 98838
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 99629
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 99841
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 99844
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100050
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100051
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100052
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100053
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100669
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 100793
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 101886
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 101887
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 101888
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 101889
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 102220
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 102226
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 102227
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 102230
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 103025
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 103164
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104132
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104133
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104134
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104135
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104136
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104137
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 104496
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 105426
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 105427
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 105605
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106679
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106680
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106681
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106682
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106683
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106684
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106939
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 106998
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 107372
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 107373
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 107376
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109301
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109302
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109303
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109304
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109306
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109350
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109396
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109564
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109565
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109566
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109567
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109568
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109569
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109570
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 109571
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 110872
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112174
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112179
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112180
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112181
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112182
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112183
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 112277
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113416
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113417
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113672
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113674
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113676
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113677
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 113678
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115161
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115162
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115163
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115164
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115165
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115167
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115168
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 115336
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 116736
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 116737
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 116738
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 116739
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 116799
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117936
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117937
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117938
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117939
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117943
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117944
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 117945
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 118643
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119071
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119072
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119073
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119074
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119075
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 119076
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120647
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120648
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120649
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120650
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120651
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 120652
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 121861
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 121862
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122201
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122202
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122203
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122204
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122205
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122210
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 122211
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 123504
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 123505
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 123507
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 123508
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 123509
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 124681
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 124682
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 124683
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 124684
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 124685
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 126348
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 126349
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 126350
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 126351
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 126352
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127366
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127409
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127442
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127524
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127619
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 127620
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 129289
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 129290
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 129291
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 129292
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 129293
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 130774
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 130779
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 130780
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 130782
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 130783
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132212
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132213
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132214
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132215
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132216
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132224
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 132225
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 133690
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 133691
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 133692
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 133693
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 133694
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135175
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135176
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135177
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135178
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135179
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135180
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 135181
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136726
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136727
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136728
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136729
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136730
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136818
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136819
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136820
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136821
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136860
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136861
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136862
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136863
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 136864
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 138414
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 138422
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 138423
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 138424
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 138425
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 139751
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 140034
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 140035
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 140036
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 140037
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144549
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144550
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144551
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144552
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144553
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 144554
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146564
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146565
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146566
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146567
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146568
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 146569
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1
+    - ItemId: 147938
+      ItemNum: 1
+      ObtainTime: 1
+      AvailPeriod: -1

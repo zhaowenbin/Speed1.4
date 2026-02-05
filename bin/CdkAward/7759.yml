@@ -1,0 +1,213 @@
+Experience: 100000 #奖励经验
+SuperMoney: 500000 #奖励点券
+TotalHonor: 2000000 #奖励荣誉
+Charm: 2000000 #奖励魅力
+Items:
+  - ItemId: 127748 #道具id
+    ItemNum: 12888 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 129099 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 119059 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 98830 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 98263
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 74362
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 109563
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 106676
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 70047
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127748 #道具id
+    ItemNum: 12888 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 127438 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 119058 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 109560 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 102219
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 94838
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 85942
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 78292
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 71452
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 63429
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127748 #道具id
+    ItemNum: 12888 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 127438 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 119058 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 109560 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 102219
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 94838
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 85942
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 78292
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 71452
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 63429
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 116734
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127359
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 126537
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 126357
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 126356
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 124686
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 124680
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 123502
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 122200
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 120657
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 116735
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 110709
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127441
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 90945
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 115160
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 123501
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 118729
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127365
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127618
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127617
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 127616
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 119063
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 110710
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久

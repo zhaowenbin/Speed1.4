@@ -1,0 +1,25 @@
+Experience: 100000 #奖励经验  魅定制
+SuperMoney: 40000000 #奖励点券
+TotalHonor: 2000000 #奖励荣誉
+Charm: 2000000 #奖励魅力
+Items:
+  - ItemId: 127748 #道具id
+    ItemNum: 400000 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 22018 #道具id
+    ItemNum: 15 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 21988 #道具id
+    ItemNum: 15 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 21982 #道具id
+    ItemNum: 15 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 81012
+    ItemNum: 200000 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久

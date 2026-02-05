@@ -1,0 +1,13 @@
+Experience: 100000 #奖励经验#随机T礼盒
+SuperMoney: 10000 #奖励点券
+TotalHonor: 1888888 #奖励荣誉
+Charm: 1888888 #奖励魅力
+Items:
+  - ItemId: 127748 #道具id
+    ItemNum: 28888 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 81012 #道具id
+    ItemNum: 188888 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久

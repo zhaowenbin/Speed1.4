@@ -1,0 +1,45 @@
+xiazhu: 127748
+itemidnumber: 9999
+ccname: 你好
+carid: 127441 #比赛模式的显示的车id
+numbertype: 555 #消息id
+Alltalk: 1111 #全服公告
+#单挑
+itemid1: 26082  #扣除或者奖励的道具id
+num: 1000      #赢的人获得/输的的得到
+#四人赛
+itemid: 26082 #扣除或者奖励的道具ID
+number1: 1000   #第一名获得
+number2: 500   # 第二名获得
+number3: 300    # 第三名获得
+number4: 1800   # 未完成/最后一名扣除的数量
+#六人赛
+itemidd: 26082 #扣除或者奖励的道具ID
+numberd1: 500   #第一名获得
+numberd2: 1000   # 第二名获得
+numberd3: 300    # 第三名获得
+numberd4: 200   # 第四名获得
+numberd5: 100 # 第五名获得
+numberd6: 2000 # 未完成/最后一名扣除的数量
+CostExchangeItemID: 26082   # 魔法阵兑换的道具id
+MagicLampLight: #小橘子神灯
+  LightItemID: 75643 #消耗的物品ID
+  LightItemName: "神灯券"
+  LightNum1: 10 #抽一次需要的数量
+  LightNum2: 100 #抽五次需要的数量
+  LightNum3: 1 #抽二十此需要的数量
+MagicCup: #魔力圣杯
+  CupItemID: 81011 #消耗的物品ID
+  CupItemName: "魔力杖"
+  CupNum1: 10 #抽一次需要的数量
+  CupNum2: 100 #抽十次需要的数量
+  CupNum3: 1000 #抽五十次需要的数量
+MagicHouse: #终极魔法阵
+  MagicHouseItemID: 83073 #消耗的物品ID
+  MagicHouseItemName: "终极召唤卡" #消耗的物品ID
+  MagicHouseNum: 100 #消耗的物品数量
+CarTreasure: #赛车夺宝
+  CarTreasureItemID: 99662 #消耗的物品ID
+  CarTreasureItemName: "夺宝券"
+  CarTreasureNum1: 10 #抽一次需要的数量
+  CarTreasureNum2: 1 #抽十次需要的数量

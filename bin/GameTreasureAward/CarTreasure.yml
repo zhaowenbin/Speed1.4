@@ -1,0 +1,337 @@
+Items:
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 129099  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 129099  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #这个天数360代表30天吗
+    CanExchange: 1 
+    OtherAttribute: 1
+    ItemId: 130778
+    Probability: 1 
+    ExchangePieceNum: 1500
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 130778  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135165  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135165  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135166  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135166  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135167  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135167  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135168  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135168  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 138418  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 138418  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 127616  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 127616  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 131937  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 131937  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 132211  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 132211  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135170  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135170  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 130777  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 130777  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 119059  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 119059  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 133688  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 133688  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 133689  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 133689  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135171  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 135171  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 136723  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 136723  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1
+    AvailPeriod: -1 #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 136713  #物品id
+    Probability: 1  #概率 越小越难中
+    ExchangePieceNum: 1500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 1   #0普通1极品
+    AvailPeriod: 168   #永久
+    CanExchange: 1  #是否可以兑换 0就是不能 1就是能
+    OtherAttribute: 1 
+    ItemId: 136713  #物品id
+    Probability: 1000  #概率 越小越难中
+    ExchangePieceNum: 500 #兑换碎片数量OK
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 12386
+    Probability: 1
+    ExchangePieceNum: 0
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 12376
+    Probability: 18000
+    ExchangePieceNum: 0
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 12378
+    Probability: 18000
+    ExchangePieceNum: 0
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 12380
+    Probability: 18000
+    ExchangePieceNum: 0
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 96597
+    Probability: 18000
+    ExchangePieceNum: 0
+  - ItemNum: 1
+    ItemType: 0
+    AvailPeriod: 0 
+    CanExchange: 1 
+    OtherAttribute: 0
+    ItemId: 12377
+    Probability: 18000
+    ExchangePieceNum: 0

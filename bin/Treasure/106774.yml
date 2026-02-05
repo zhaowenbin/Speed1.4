@@ -1,0 +1,214 @@
+- Seed: 1 ##概率种子(1-100)  ##悬浮套装
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items: 
+    - ItemId: 128491
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 128481
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 128351
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 128341
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127272
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127259
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122993
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122983
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122973
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122963
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120179
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120169
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119629
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119619
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119609
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119599
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110574
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110564
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102775
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102765
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+- Seed: 98 ##概率种子(1-100)  ##悬浮套装
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items: 
+    - ItemId: 93113
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 93123
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 25529
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 25516
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 25517
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 25530
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128380
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128381
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128390
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128391
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126827
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126828
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126837
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126838
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128200
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128201
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128210
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128211
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128806
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128807
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128816
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 128817
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129620
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129629
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129630
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129692
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129698
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129909
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 130317
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 130489
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      

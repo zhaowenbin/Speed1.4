@@ -1,0 +1,329 @@
+﻿- Seed: 1 
+  ItemType: 1 #套装礼盒3
+  Items:
+    - ItemId: 129012 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 129011 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 129002 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 129001 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128989 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128988 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128979 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128978 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+- Seed: 90 ##T2机甲赛车
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 126346
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126345
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124678
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124677
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123512
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123497
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122206
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122198
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120656
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119061
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119060
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118638
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+- Seed: 90 ##T1机甲赛车
+  ItemType: 0 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 123498
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122197
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120655
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117933
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117932
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 116733
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115158
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 112175
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109562
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109298
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 106678
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104131
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104128
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102951
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 100047
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98828
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98827
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98262
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 95682
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 94840
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 93573
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 91959
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 89935
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88863
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88726
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88725
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88724
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88723
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88683
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 85945
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 84868
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 83039
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 81292
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 80159
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78911
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78295
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 76477
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74885
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74360
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 73696
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 72740
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 72277
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 71455
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 69207
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 68094
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 66598
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 65859
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64983
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64982
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64981
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64879
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63705
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63430
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 60429
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 34850
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 33257
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 28778
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27565
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27520
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27519
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1       

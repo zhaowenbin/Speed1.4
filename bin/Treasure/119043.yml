@@ -1,0 +1,110 @@
+- Seed: 5 ##概率种子(1-100)
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 128491 #烈麟青穹套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 125903 #晚星甜梦套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 125626 #山海秋神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 125616 #山海秋神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124561 #白骨晶晶套装
+      ItemNum: 1
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124551 #齐天大圣套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 129890 #巴啦啦小魔仙套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 129880 #游乐王子套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126828 #宫宴黑玫套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126838 #宫宴黑玫套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+- Seed: 98 ##概率种子
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 128351 #月桂仙宫套装
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 128341 #花街灯昼套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127429 #15周年庆典套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127419 #15周年庆典套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127272 #炽焰战警套装
+      ItemNum: 2 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127259 #稀世·梦幻国度套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127236 #稀世·梦幻国度套装
+      ItemNum: 5 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127180 #帝皇铠甲套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 127167 #帝皇铠甲套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127080 #山海冬神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127070 #山海冬神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126974 #拂光掠影-黑套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126964 #拂光掠影-黑套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126954 #拂光掠影-白套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126934 #拂光掠影-白套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1

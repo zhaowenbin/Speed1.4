@@ -1,0 +1,685 @@
+﻿- Seed: 1 
+  ItemType: 1 #套装礼盒8
+  Items:
+    - ItemId: 128787 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128786 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128777 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128776 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128767 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128766 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128757 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128756 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128747 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128746 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128737 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128736 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128727 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128726 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128717 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128716 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128707 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128706 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128697 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128696 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128687 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128686 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128677 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128676 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128667 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128666 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128657 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128656 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128644 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128643 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128631 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128630 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128621 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128620 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128611 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128610 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128601 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128600 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128591 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128590 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128581 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128580 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128571 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128570 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128561 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128560 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128551 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128550 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128541 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128540 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128451 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128450 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128441 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128440 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128331 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128330 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128321 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128320 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128051 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128050 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128041 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 128040 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 127971 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 127970 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 127961 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 127960 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126571 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126562 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126553 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126547 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126214 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 126208 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125686 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125685 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125676 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125675 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125384 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125383 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125374 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125373 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125284 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125278 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125159 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 125149 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124438 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124437 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124428 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124427 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124332 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124331 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124322 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124321 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124122 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124121 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124112 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 124111 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 132869 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+- Seed: 90 ##T2机甲赛车
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 126346
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 126345
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124678
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 124677
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123512
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123497
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122206
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122198
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120656
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119061
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119060
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118638
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+- Seed: 90 ##T1机甲赛车
+  ItemType: 0 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 123498
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122197
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120655
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117933
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117932
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 116733
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115158
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 112175
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109562
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109298
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 106678
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104131
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104128
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102951
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 100047
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98828
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98827
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98262
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 95682
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 94840
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 93573
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 91959
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 89935
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88863
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88726
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88725
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88724
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88723
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 88683
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 85945
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 84868
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 83039
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 81292
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 80159
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78911
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 78295
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 76477
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74885
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74360
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 73696
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 72740
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 72277
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 71455
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 69207
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 68094
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 66598
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 65859
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64983
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64982
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64981
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 64879
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63705
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63430
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 60429
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 34850
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 33257
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 28778
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27565
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27520
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 27519
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1       

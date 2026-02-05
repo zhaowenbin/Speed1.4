@@ -1,0 +1,25 @@
+Experience: 81234200 #奖励经验#全车全皮部分座椅套装摩托
+SuperMoney: 10000000 #奖励点券
+TotalHonor: 5000 #奖励荣誉
+Charm: 500 #奖励魅力
+Items:
+  - ItemId: 96611 #道具id只改这几个代码就行  ，对应另一个文件夹名字  这个1是什么意思
+    ItemNum: 999999 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 96612 #道具id
+    ItemNum: 999999 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 96613 #道具id
+    ItemNum: 999999 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 96614 #道具id
+    ItemNum: 999999 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久
+  - ItemId: 96615 #道具id
+    ItemNum: 999999 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: 0 #0显示数量 -1显示永久

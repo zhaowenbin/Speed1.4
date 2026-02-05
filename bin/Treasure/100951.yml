@@ -1,0 +1,298 @@
+- Seed: 1 ##概率种子(1-100)套装礼盒
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 10993 #傀儡
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110150 #稀世·良辰美景套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110140 #稀世·良辰美景套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109390 #稀世·至尊套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109380 #稀世·至尊套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123912 #稀世·精灵幻境套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123902 #稀世·精灵幻境套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123892 #山海夏神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123882 #山海夏神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123013 #稀世·梁祝化蝶套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123003 #稀世·梁祝化蝶套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 100484 #稀世·水龙吟套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 99070 #稀世·鸿运锦鲤套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 99060 #稀世·鸿运锦鲤套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      
+    - ItemId: 100474 #稀世·水龙吟套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1   
+    - ItemId: 106807 #稀世·星辰之语套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 104099 #稀世·仙履奇缘套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115013 #稀世·明日之诗套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115003 #稀世·明日之诗套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117727 #稀世·创世死神套装
+      ItemNum: 1
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117737 #稀世·创世之神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119309 #稀世·墨龙套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119299 #稀世·墨龙套装
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: 0 #0显示数量-1显示永久
+- Seed: 98 ##概率种子
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 118226 #冰雪幻想套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118216 #冰雪幻想套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118206 #昼宇星辰套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118196 #昼宇星辰套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 116519 #一叶知秋套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 116427 #绘梦天鹅套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 116417 #绘梦天鹅套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115153 #梨园戏蝶套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115143 #梨园戏蝶套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110668 #憨憨兔套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1    
+    - ItemId: 110661 #憨憨兔套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110574 #浮生世语套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110564 #浮生世语套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110290 #澜莲百媚套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110280 #澜莲百媚套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110270 #熊猫警探套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110260 #熊猫警探套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110230 #凤鸣玄金套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 110220 #凤鸣玄金套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110210 #碧海星梦套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110200 #碧海星梦套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109277 #青黛花戏套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109267 #青黛花戏套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104089 #游园惊梦套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 104079 #游园惊梦套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102775 #夜之幽兰服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 102765 #夜之幽兰服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1   
+    - ItemId: 93824 #彩音春栎套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 93814 #彩音春栎套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 92242 #鱼夜情缘服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 92232 #鱼夜情缘服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 91347 #幻影珊瑚服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 91337 #幻影珊瑚服饰
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122993 #沧海龙吟套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122983 #沧海龙吟套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122973 #圣烬红莲套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 122963 #圣烬红莲套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1   
+    - ItemId: 121858 #巧樱兔娘套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 121845 #圣耀狼叔套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 121733 #沧海之心套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 121720 #沧海之心套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 121010 #山海春神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 121000 #山海春神套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 120179 #沧海梦境套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1     
+    - ItemId: 120169 #沧海梦境套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119629 #百幻蝶仙套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119619 #百幻蝶仙套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119609 #悠悠鹿灵套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 119599 #悠悠鹿灵套装
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      

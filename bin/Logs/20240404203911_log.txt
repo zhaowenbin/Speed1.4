@@ -1,0 +1,5 @@
+[2024-04-04 20:39:11.995][info]: [初始化日志库]
+[2024-04-04 20:39:11.995][info]: [启动飞车服务端]
+[2024-04-04 20:40:10.927][info]: [OnFullReceive][解密失败][Uin:10004][Content:2][Ver:-31413][BodyFlag:1]
+[2024-04-04 20:40:40.280][info]: [OnFullReceive][解密失败][Uin:10004][Content:3][Ver:-31413][BodyFlag:1]
+[2024-04-04 20:41:11.298][info]: [OnFullReceive][解密失败][Uin:10004][Content:4][Ver:-31413][BodyFlag:1]

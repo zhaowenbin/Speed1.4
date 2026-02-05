@@ -1,0 +1,402 @@
+﻿- Seed: 1 
+  ItemType: 1 #门神礼盒
+  Items:
+    - ItemId: 19752 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 109563 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 110710 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 21982 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 21988 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 22012 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 22018 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+    - ItemId: 66639 #这个是衣服ID 这个是衣服ID  也可以是车
+      ItemNum: 1 #不用管
+      ObtainTime: 1 #不用管
+      AvailPeriod: -1 # -1显示永久
+- Seed: 2500 ##T2机甲赛车
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 73609
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74146
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74145
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74144
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74143
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74142
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 68237
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68236
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 68235
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 66639
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 66530
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 65122
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 65121
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 63570
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30772
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 30771
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 29433
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 27465
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 19318
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 16893
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 23247
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 76735
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 63557
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 83857
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      
+    - ItemId: 12384 #悬挂系统-1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12379 #悬挂系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12380 #引擎装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12378 #燃料系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12377 #进气系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12376 #点火装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 62787 #蝴蝶结
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 96599 #防护+2
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65032 #增压+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65029 #离合+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65026 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 124674 #超核玩家名片夹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 124673 #心悦限定名片夹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 109573 #心悦限定名片夹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      
+    - ItemId: 12384 #悬挂系统-1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12379 #悬挂系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12380 #引擎装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12378 #燃料系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12377 #进气系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12376 #点火装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 62787 #蝴蝶结
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 96599 #防护+2
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65032 #增压+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65029 #离合+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65026 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 127621 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126354 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 126353 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124688 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 124687 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 123510 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 122209 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 120654 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 119070 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 119068 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 117946 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 117942 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 117940 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116742 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 116741 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113681 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113419 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 113418 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109572 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 109305 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 108325 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 106686 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 105428 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 102228 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 10699 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 26669 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 26668 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 25886 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 25885 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 27239 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 70050 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 80172 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 83715 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 84663 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88089 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88692 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88869 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 88870 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 94847 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 100899 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 12828 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 11375 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      

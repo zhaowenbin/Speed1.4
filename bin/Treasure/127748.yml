@@ -1,0 +1,211 @@
+- Seed: 1 ##概率种子(1-100)
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 89833 #
+      ItemNum: 1000
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 86905 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 117727 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 117737 #
+      ItemNum: 10000
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 94723 #
+      ItemNum: 10000
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 100952 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 109719 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 109721 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 22024 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12387 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12386 #
+      ItemNum: 10000 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+   
+- Seed: 10000000 ##概率种子(1-100)
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 126523 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 127645 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 109722 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 119043 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 127652 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 100951 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 127653 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 109721 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间 
+    - ItemId: 109647 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 62787 #道具id
+      ItemNum: 10000 
+      ObtainTime: 0 
+      AvailPeriod: 0
+    - ItemId: 106774 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 106602 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间 
+    - ItemId: 100952 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 100925 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #时间
+    - ItemId: 98381 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 94723 #道具id
+      ItemNum: 10000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 95798 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久 
+    - ItemId: 109719 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 127733 #道具id
+      ItemNum: 1000 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 94674 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117860 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117859 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117858 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117857 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117855 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117854 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 117853 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 100952 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 108485 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 108484 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 108483 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 109661 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 109662 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 109663 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 94685 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 122037 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 95798 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 99526 #道具id
+      ItemNum: 100 #数量
+      ObtainTime: 0 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永久
+    - ItemId: 89833 #
+      ItemNum: 100 
+      ObtainTime: 0 
+      AvailPeriod: 0
+    - ItemId: 26082 #
+      ItemNum: 100 
+      ObtainTime: 0 
+      AvailPeriod: 0      

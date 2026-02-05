@@ -1,0 +1,65 @@
+﻿  Login.cpp
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(503,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(545,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(624,14): warning C4244: “参数”: 从“DWORD”转换到“BYTE”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(635,12): warning C4267: “初始化”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(637,14): warning C4244: “参数”: 从“DWORD”转换到“BYTE”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(644,14): warning C4244: “参数”: 从“DWORD”转换到“BYTE”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(681,12): warning C4244: “初始化”: 从“__int64”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(711,12): warning C4244: “初始化”: 从“__int64”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(717,12): warning C4244: “初始化”: 从“__int64”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(746,12): warning C4244: “初始化”: 从“__int64”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(752,12): warning C4244: “初始化”: 从“__int64”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(769,12): warning C4267: “初始化”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(778,12): warning C4267: “初始化”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(783,12): warning C4267: “初始化”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(785,14): warning C4267: “=”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Server\Utils.h(800,12): warning C4267: “初始化”: 从“size_t”转换到“DWORD”，可能丢失数据
+  (编译源文件“Login.cpp”)
+  
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,74): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,81): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,95): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,102): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,109): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,116): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(39,123): warning C4838: 从“char”转换到“BYTE”需要收缩转换
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(258,16): warning C4244: “初始化”: 从“ULONG_PTR”转换到“DWORD”，可能丢失数据
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(261,24): warning C4311: “类型强制转换”: 从“void *”到“DWORD”的指针截断
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(261,24): warning C4302: “类型强制转换”: 从“void *”到“DWORD”截断
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(261,13): warning C4312: “类型强制转换”: 从“unsigned long”转换到更大的“MSGHEAD *”
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(327,17): warning C4244: “=”: 从“LONG_PTR”转换到“long”，可能丢失数据
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(441,23): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(466,23): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\Login.cpp(491,23): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+  Launcher.vcxproj -> F:\QQ飞车研究\源码研究\自用qiu版 2024.11.26（测试）\Launcher (新带user.db) - 副本\bin\x64\QQSpeedLauncher.exe

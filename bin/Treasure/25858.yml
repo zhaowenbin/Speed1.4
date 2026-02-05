@@ -1,0 +1,14 @@
+- Seed: 15 ##概率种子(1-100)  摩托车车礼盒
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 99662 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: 0 #0显示数量 -1显示永
+- Seed: 99 ##概率种子(1-100)
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 99662
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 

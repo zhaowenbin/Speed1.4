@@ -1,0 +1,18 @@
+##拍卖配置
+Open: 1 #开放拍卖
+Content: "这是公告"
+Items:
+  - ItemId: 110710 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    StartingPrice: 1000 #初始价格
+    IncreasePrice: 1000 #每次增加的价格
+    CommodityId: 0 #当前商品索引 每个索引不同 0开始 不超过255
+    Time: "2023-12-23 16:00:00" #结束时间
+  - ItemId: 99070 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    StartingPrice: 1000 #初始价格
+    IncreasePrice: 1000 #每次增加的价格
+    CommodityId: 1 #当前商品索引
+    Time: "2023-12-23 16:00:00" #结束时间

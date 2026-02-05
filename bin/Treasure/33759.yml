@@ -1,0 +1,38 @@
+- Seed: 5 ##概率种子(1-100)6级宝石随机盲盒
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 22018 #六道神尊
+      ItemNum: 3 #数量
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 21988 #上古之神
+      ItemNum: 3 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 21982 #圣域炽天使
+      ItemNum: 3 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 21994 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+- Seed: 1500 ##概率种子(1-100)  
+  ItemType: 0 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 22018 #六道神尊
+      ItemNum: 3 #数量
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 21988 #上古之神
+      ItemNum: 3 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 21982 #圣域炽天使
+      ItemNum: 3 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 21994 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0

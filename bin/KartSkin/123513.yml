@@ -1,0 +1,51 @@
+ShapeSuitLevel:
+  - SuitID: 123238
+    lantu: 3
+    nengyuan: 0
+    LevelChoice: 1
+    Value1: 0
+    Value2: 0
+    ResourceLen: 0
+    EffectResLen: 0
+    EffectID: 0
+    Level: 0
+  - SuitID: 123238
+    lantu: 3
+    nengyuan: 100
+    LevelChoice: 2
+    Value1: 0
+    Value2: 0
+    ResourceLen: 0
+    EffectResLen: 0
+    EffectID: 0
+    Level: 0
+  - SuitID: 123238
+    lantu: 3
+    nengyuan: 200
+    LevelChoice: 3
+    Value1: 0
+    Value2: 0
+    ResourceLen: 0
+    EffectResLen: 0
+    EffectID: 0
+    Level: 0
+  - SuitID: 123238
+    lantu: 6
+    nengyuan: 300
+    LevelChoice: 4
+    Value1: 0
+    Value2: 0
+    ResourceLen: 0
+    EffectResLen: 0
+    EffectID: 0
+    Level: 0
+  - SuitID: 123238
+    lantu: 6
+    nengyuan: 400
+    LevelChoice: 5
+    Value1: 0
+    Value2: 0
+    ResourceLen: "Avatar/kart_new/132207/MODEL/zishen.nif"
+    EffectResLen: "Avatar/kart_new/132207/MODEL/zishen.nif"
+    EffectID: 0
+    Level: 2

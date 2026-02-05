@@ -1,0 +1,15 @@
+﻿- Seed: 1 ##概率种子(1-100)
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 127748 #
+      ItemNum: 600 
+      ObtainTime: 1 
+      AvailPeriod: 0
+
+- Seed: 99 ##概率种子
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 127748 #
+      ItemNum: 500 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: 0 #0显示数量-1显示永久

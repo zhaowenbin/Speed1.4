@@ -1,0 +1,2068 @@
+- CommodityID: 63505 #商品ID136725
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 45000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 40000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 96599 #商品ID136725
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 45000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 40000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 25858 #商品ID136725
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 45000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 40000000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 40000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 138417 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数
+- CommodityID: 99662 #商品ID136725
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 45000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 40000000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 40000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 136725 #商品ID136725
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 450000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 400000000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 100000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 96597 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 30000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 10000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 100000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 66641 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 300000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 5 #购买数量 
+- CommodityID: 27518 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 65032 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 5 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 3 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 65029 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 5 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 3 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 65026 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 5 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 3 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 65031 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 65028 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 65025 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 7000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 6500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 3500 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 22082 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 120000 #价格 点券
+      BuyNum: 2 #购买数量
+    - PriceIdx: 0 #价格索引
+      Value: 60000 #价格 点券
+      BuyNum: 1 #购买数量
+    - PriceIdx: 0 #价格索引
+      Value: 240000 #价格 点券
+      BuyNum: 3 #购买数量
+- CommodityID: 26082 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 12376 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12386 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 10000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12390 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12380 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12387 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12377 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12388 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12378 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12389 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 12379 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100 #价格 点券 
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 100 #购买数量
+- CommodityID: 95456 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 120000 #价格 点券
+      BuyNum: 5 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 120000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 120000 #价格 点券 
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 120000 #价格 点券
+      BuyNum: 5 #购买数量
+- CommodityID: 129099 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119059 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 115160 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 109563 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 107370 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 106676 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 106674 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 101885 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 98830 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 98263 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 88865 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 70047 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127438 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119058 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 109560 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 102219 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 94838 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 85942 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 78292 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 71452 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 63429 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127618 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127617 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127616 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127441 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 127359 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 126357 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 126356 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 124686 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 124680 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 123502 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 123501 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 122200 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 122199 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 120657 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 120248 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 120247 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 120246 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119066 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119065 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119064 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119063 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 119062 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 118729 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 117941 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 117934 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 116735 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 115159 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 113415 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 113413 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 110710 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 110709 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 88888888 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 10595 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 80000000 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 75643 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 1000 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 1000 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 109719 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 888888888 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 100952 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 888888888 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 96617 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 888888888 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 109663 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 888888888 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 109721 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 888888888 #价格 点券 
+      BuyNum: 20 #购买数量 
+    - PriceIdx: 3 #价格索引
+      Value: 888888888 #价格 点券
+      BuyNum: 20 #购买数量
+- CommodityID: 110725 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 110720 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 102213 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 102208 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 94826 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 94821 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 86757 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 86752 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 78374 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 78369 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 72766 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 72761 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107264 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 108500 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 86905 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107250 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 99911 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 99555 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 99925 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107179 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 104629 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1  #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 103321 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 98382 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 109637 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 106632 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 101023 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 99543 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 101025 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 89833 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 106627 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 104630 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 101006 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107160 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 81898 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 81199 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 95793 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 100997 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 103304 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 101086 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 103303 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 104666 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 106597 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 106621 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107190 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107175 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107194 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107245 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 107254 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 108482 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 109692 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 109768 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 112784 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 127749 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 117832 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 123478 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 123478 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 1 #购买数量
+- CommodityID: 10207 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 20000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 5000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 14727 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 20000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 5000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 14728 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 20000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 5000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 18817 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 20000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 5000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 66641 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 1 #购买数量 
+- CommodityID: 68143 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 20000 #价格 点券
+      BuyNum: 20 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 5000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 100000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 68144 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 100 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 100 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 100 #购买数量
+    - PriceIdx: 3 #价格索引
+      Value: 500000 #价格 点券 
+      BuyNum: 100 #购买数量
+- CommodityID: 11362 #商品ID
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 1000000 #价格 点券
+      BuyNum: 1 #购买数量
+- CommodityID: 135172 #龙之传人
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+      
+- CommodityID: 133687 #千古高阁
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+      
+- CommodityID: 132209 #天行·穿梭者
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量  
+      
+- CommodityID: 130776 #梦幻旋律
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量  
+      
+- CommodityID: 129099 #至尊·火麒麟
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量           
+
+- CommodityID: 119059 #龙之传人
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量     
+
+- CommodityID: 135171 #终极黑域电魔-曹操
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量     
+      
+- CommodityID: 135170 #紫电神驹-梅
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量     
+      
+- CommodityID: 135168 #黄河
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量     
+      
+- CommodityID: 135167 #暗火
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量     
+      
+- CommodityID: 135166 #风翼
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量           
+      
+- CommodityID: 132211 #御剑游侠-竹
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量           
+      
+- CommodityID: 132210 #终极爆天甲-刘备
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 132208 #麦凯伦-天行-高阶
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 131937 #爆天雷诺-金刚
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 130778 #终极众神-吕布
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 130777 #特洛伊-冰霜骑士
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 129288 #风之使者-兰
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 127618 #至尊-影龙
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 127441 #六道魔尊
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 126537 #雷诺·幻夜-高阶
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 119063 #至曜-耀虎
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 127438 #六道神尊
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量        
+
+- CommodityID: 127616 #青木
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量              
+
+- CommodityID: 136713 #T3
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量      
+
+- CommodityID: 136712 #T3
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量      
+
+- CommodityID: 136721 #暴风雪R
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量      
+
+- CommodityID: 136723 #龙城飞将
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量      
+
+- CommodityID: 136722 #雷诺之力
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量   
+
+- CommodityID: 136724 #雷蛇
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 500000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 5000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 127748 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 132058 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 132057 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 132052 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 132079 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量
+- CommodityID: 132081 #
+  Price:
+    - PriceIdx: 0 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 10 #购买数量    
+    - PriceIdx: 1 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 5 #购买数量 
+    - PriceIdx: 2 #价格索引
+      Value: 50000000 #价格 点券 
+      BuyNum: 1 #购买数量 17455
+    - PriceIdx: 3 #价格索引
+      Value: 50000000 #价格 点券
+      BuyNum: 50 #购买数量       

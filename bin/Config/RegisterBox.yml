@@ -1,0 +1,73 @@
+﻿##注册送道具配置
+- ItemId: 12720 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 127758 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 21980 #道具id
+  ItemNum: 100 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 21986 #道具id
+  ItemNum: 100 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 21992 #道具id
+  ItemNum: 100 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 10207 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 10791 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 127748 #道具id
+  ItemNum: 10000 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 75643 #道具id
+  ItemNum: 888 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久
+- ItemId: 131937 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 98830 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 120646 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久  
+- ItemId: 146547 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久
+- ItemId: 140029 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久  
+- ItemId: 140030 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久   
+- ItemId: 129099 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久   
+- ItemId: 127616 #道具id
+  ItemNum: 1 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: -1 #0显示数量 -1显示永久   
+- ItemId: 26082 #道具id
+  ItemNum: 1000 #数量
+  ObtainTime: 1 #时间
+  AvailPeriod: 0 #0显示数量 -1显示永久   

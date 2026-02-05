@@ -1,0 +1,8 @@
+[2024-11-07 18:51:38.109][info]: [初始化日志库]
+[2024-11-07 18:51:38.109][info]: [启动飞车服务端]
+[2024-11-07 18:51:46.806][info]: [OnFullReceive][解密失败][Uin:10004][Content:2][Ver:-25012][BodyFlag:1]
+[2024-11-07 18:51:46.806][info]: [OnFullReceive][解密失败][Uin:10004][Content:2][Ver:-25012][BodyFlag:1]
+[2024-11-07 18:51:47.770][info]: [OnFullReceive][解密失败][Uin:10004][Content:2][Ver:-25012][BodyFlag:1]
+[2024-11-07 18:51:48.314][info]: [OnFullReceive][解密失败][Uin:10004][Content:3][Ver:-25012][BodyFlag:1]
+[2024-11-07 18:51:48.811][info]: [OnFullReceive][解密失败][Uin:10004][Content:3][Ver:-25012][BodyFlag:1]
+[2024-11-07 18:51:49.356][info]: [OnFullReceive][解密失败][Uin:10004][Content:4][Ver:-25012][BodyFlag:1]

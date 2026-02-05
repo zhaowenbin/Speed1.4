@@ -1,0 +1,8 @@
+﻿- Seed: 10 ##概率种子(1-100)
+  Items:
+    - ItemId: 127748 #道具id
+      ItemNum: 1 #数量
+- Seed: 90 ##概率种子(1-100)
+  Items:
+    - ItemId: 127748 #道具id
+      ItemNum: 1 #数量

@@ -1,0 +1,306 @@
+- Seed: 15 ##概率种子(1-100)  摩托车车礼盒
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 108338 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 19958  #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 127622  #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109574 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 101998 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 28665 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 26959 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 25399 #
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+- Seed: 99 ##概率种子(1-100)
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 23991
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 23016
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 22652
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 22326
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 21907
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 19623
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 17709
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 17104
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 15435
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 14105
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1  
+    - ItemId: 13705
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 14104
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 118642 #雷诺-寒冰-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 118641 #雷诺-寒冰-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 118640 #雷诺-寒冰-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 118639 #雷诺-寒冰-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109610 #雷诺-Q萌-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109609 #雷诺-Q萌-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109608 #雷诺-Q萌-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109607 #雷诺-Q萌-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109606 #雷诺-战神-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109605 #雷诺-战神-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109604 #雷诺-战神-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109603 #雷诺-战神-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109602 #雷诺-黑狱-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109601 #雷诺-黑狱-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109600 #雷诺-黑狱-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109599 #雷诺-黑狱-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109594 #雷诺-冠军-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109593 #雷诺-冠军-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109592 #雷诺-冠军-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 109591 #雷诺-冠军-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105437 #雷诺-黑武士-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105436 #雷诺-黑武士-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105435 #雷诺-黑武士-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105435 #雷诺-黑武士-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105433 #雷诺-樱语-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105432 #雷诺-樱语-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105431 #雷诺-樱语-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 105430 #雷诺-樱语-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74893 #雷诺-海军-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久、
+    - ItemId: 74892 #雷诺-海军-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74891 #雷诺-海军-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74890 #雷诺-海军-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74889 #雷诺-空军-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74888 #雷诺-空军-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74887 #雷诺-空军-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74886 #雷诺-空军-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74368 #陆军-雷诺-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74367 #陆军-雷诺-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74366 #陆军-雷诺-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 74365 #陆军-雷诺-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 69217 #雷诺-怒焰-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 69216 #雷诺-怒焰-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 69215 #雷诺-怒焰-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 65863 #雷诺-X战警-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 65862 #雷诺-X战警-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 65861 #雷诺-X战警-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 65860 #雷诺-X战警-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 64301 #雷诺-电极-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 64300 #雷诺-龙卷风-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 64299 #雷诺-怒焰-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 34857 #雷诺-惩戒-车胎
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 34856 #雷诺-惩戒-侧翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 34855 #雷诺-惩戒-尾翼
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 34854 #雷诺-惩戒-龙头
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量 -1显示永久
+    - ItemId: 62787
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1      

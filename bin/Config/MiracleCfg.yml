@@ -1,0 +1,199 @@
+﻿##魔力圣杯分解配置
+MagicCupExchange:
+  EAIT_CAR: 10000 #赛车
+  EAIT_SKIN: 10000 #皮肤
+  EAIT_CLOTHES: 10 #装扮
+  EAIT_PROP: 5 #道具
+  EAIT_PET: 5 #宠物
+  EAIT_STONE: 10 #宝石
+##奇迹阁兑换配置
+MiracleCfg:
+  - ItemId: 127748 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 0
+    AvailPeriod: 0 #0显示数量 -1显示永久
+    ItemType: 0 #稀有属性
+    ComsumeItemId: 118848 #消耗物品
+    ComsumeItemNum: 1 #消耗数量 
+  - ItemId: 144521 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: 999999 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 、
+    ComsumeItemId: 127747 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 120646 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 146547 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 127618 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 135167 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 106673 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 140032 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 138417 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 138421 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 118970 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 144431 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 108456 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 127761 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 135084 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 129287 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 144527 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 140033 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 119067 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 144524 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 136722 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 144526 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 119059 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 119063 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 106675 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 130778 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 146550 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 74362 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 144523 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 101885 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 
+  - ItemId: 135171 #道具id
+    ItemNum: 1 #数量
+    AvailPeriod: -1 #0显示数量 -1显示永久
+    ItemType: 1 #稀有属性
+    ComsumeItemId: 127748 #消耗物品
+    ComsumeItemNum: 50000   #消耗数量 

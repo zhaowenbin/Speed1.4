@@ -1,0 +1,69 @@
+Experience: 1 #奖励经验  魅定制
+SuperMoney: 1 #奖励点券
+TotalHonor: 1 #奖励荣誉
+Charm: 1 #奖励魅力
+Items:
+  - ItemId: 135171 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 135170 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 135168 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 135167 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 135166
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 135165 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 133723 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 133689 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 133688 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 132211
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 132210
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 132208 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 132203 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 131937 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 130800 #道具id
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久
+  - ItemId: 130778
+    ItemNum: 1 #数量
+    ObtainTime: 1 #时间
+    AvailPeriod: -1 #0显示数量 -1显示永久

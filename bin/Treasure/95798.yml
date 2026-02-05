@@ -1,0 +1,90 @@
+- Seed: 5 ##概率种子(1-100) 宝珠宝箱
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 87879 #亚洲总决赛冠军套装
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 89535 #谁是车王选手头盔
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 89536 #SSC季度冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 89576 #谁是车王选手头盔
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 15225 #SSC22秋冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 100783 #全国公开赛冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 100782 #车王S13冠军皇冠
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 102092 #SS
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+- Seed: 97 ##概率种子(1-100) 宝珠宝箱
+  ItemType: 2 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 11015 #导弹
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 11016 #盾牌
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12384 #悬挂系统-1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12379 #悬挂系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12380 #引擎装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12378 #燃料系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12377 #进气系统+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 12376 #点火装置+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0 
+    - ItemId: 62787 #蝴蝶结
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 96599 #防护+2
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65032 #增压+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65029 #离合+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0
+    - ItemId: 65026 #推荐+1
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: 0       

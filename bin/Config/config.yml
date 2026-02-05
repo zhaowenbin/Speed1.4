@@ -1,0 +1,26 @@
+Server:
+  # 大区名
+  Name: "电信区"
+  Title: "你爹的区"
+  Model: "tcp"
+  # 外网IP地址
+  IP: "127.0.0.1"
+  # 外网端口
+  TcpPort: 27015
+  UdpPort: 27015
+  Bind:
+    # 绑定的IP地址
+    IP: "0.0.0.0"
+    # 绑定的端口
+    TcpPort: 27015
+    UdpPort: 27015
+QQServer: # for ZingSpeed
+  IP: "127.0.0.1"
+  TcpPort: 27016
+  Bind:
+    IP: "0.0.0.0"
+    TcpPort: 27016
+#SyncTime: 10000 #多人同步加载时间 太短会卡起步
+DanceTime: 13000 #10秒跳舞
+GameOverTime: 10000 #10秒结算
+UnLockFPS: 1 #解锁更高帧数注意修改后手感会发生变化建议不变

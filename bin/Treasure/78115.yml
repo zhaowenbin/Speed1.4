@@ -1,0 +1,142 @@
+- Seed: 5 ##概率种子(1-100)227车加皮随机盲盒
+  ItemType: 1 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 127616 #六道神尊
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110710 #上古之神
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 119063 #圣域炽天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123501 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118729 #上古魔尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127365 #圣域大天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127618 #创世之神
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127617 #神谕天尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129099 #六道神尊
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109563 #上古之神
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 119059 #圣域炽天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98263 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74362 #上古魔尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 90945 #圣域大天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 106676 #创世之神
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115160 #神谕天尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63429 #终极幻影
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1       
+- Seed: 1500 ##概率种子(1-100)  
+  ItemType: 0 #奖励边框颜色 0普通 1金色极品 2紫色稀有
+  Items:
+    - ItemId: 127616 #六道神尊
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 110710 #上古之神
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 119063 #圣域炽天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 123501 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 118729 #上古魔尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127365 #圣域大天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127618 #创世之神
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 127617 #神谕天尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1
+    - ItemId: 129099 #六道神尊
+      ItemNum: 1 #数量
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 109563 #上古之神
+      ItemNum: 1 #数量
+      ObtainTime: 1 #时间
+      AvailPeriod: -1 #0显示数量-1显示永久
+    - ItemId: 119059 #圣域炽天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 98263 #圣殿剑魂
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 74362 #上古魔尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 90945 #圣域大天使
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 106676 #创世之神
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 115160 #神谕天尊
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
+    - ItemId: 63429 #终极幻影
+      ItemNum: 1 
+      ObtainTime: 1 
+      AvailPeriod: -1 
